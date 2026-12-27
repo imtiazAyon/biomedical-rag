@@ -1,0 +1,11 @@
+.env
+env
+*.env
+ori_pqal.json
+ori_pqal.json.*
+chroma_db/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+Thumbs.db
